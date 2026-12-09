@@ -33,6 +33,12 @@ Each connector folder has its own short guide and a `server.json` for the [offic
 - **Data Migrator** (https://redcenterstudio.com/app-mover/?tab=data#run): Free 1,000-record trial (7 days, once per app); 30-day passes: Starter `$39 USD` (10,000 records, 1 GB files), Migration `$69 USD` (100,000 records, 5 GB files), Large `$199 USD` (500,000 records, 50 GB files).
 - **What you own**: Everything deploys to your own Cloudflare account (Workers, D1, R2) as TypeScript, React, Hono, and Drizzle code with zero platform lock-in.
 
+## One plugin instead of eight connectors
+
+If you use Google Antigravity, Cursor or OpenCode, or you would rather not add each connector by hand, use the packaged plugin. It bundles all eight servers with the OAuth configuration already declared:
+
+https://github.com/Red-Center-Studio/red-center-studio-plugin
+
 ## Links
 
 - App Mover: https://redcenterstudio.com/app-mover/
