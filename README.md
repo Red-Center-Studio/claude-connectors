@@ -7,7 +7,7 @@ Remote MCP connectors you add to Claude by URL. Built and run by [Red Center Stu
 | [WebDesk for Claude](webdesk-claude/) | Build and publish a small business website from Claude. Free plan. | `https://mcp.redcenterstudio.com/mcp` |
 | [Site Watch](sitewatch/) | Website monitoring in Claude: domain, certificate, DNS and email checks with plain alerts and fixes. Free plan. | `https://mcp.redcenterstudio.com/sitewatch/mcp` |
 | [VaultSheet](vaultsheet/) | Fills security questionnaires from your approved answers, word for word, with gaps flagged. Free plan. | `https://mcp.redcenterstudio.com/vaultsheet/mcp` |
-| [Bubble to Cloudflare App & Data Migrator](nocode-migrator/) | Moves a Bubble® app's UI, backend, D1 database, and R2 files into your Cloudflare account. Free audit and 10-page preview. | `https://nc.redcenterstudio.com/mcp` |
+| [Bubble to Cloudflare App & Data Migrator](nocode-migrator/) | Moves a Bubble® app's UI, backend, D1 database, and R2 files into your Cloudflare account. Free audit and 5-page preview. | `https://nc.redcenterstudio.com/mcp` |
 
 Also from the studio, in other repositories:
 
@@ -29,7 +29,7 @@ Each connector folder has its own short guide and a `server.json` for the [offic
 
 ## How it works / what it costs / what you own
 
-- **App Mover** (https://redcenterstudio.com/app-mover/): Free audit, migration plan, and 10-page interactive preview (no key). Full rebuilds including matching data pass, 2 rebuild rounds, and 30-day fix window: Small `$159 USD` (up to 10 pages), Standard `$299 USD` (up to 30 pages), Large `$389 USD` (up to 80 pages; 81 to 250 add `$3 USD`/page; over 250 custom quote), Developer mode `$45 USD`.
+- **App Mover** (https://redcenterstudio.com/app-mover/): Free audit, migration plan, and 5-page interactive preview (no key). Full rebuilds including matching data pass, 2 rebuild rounds, and 30-day fix window: Small `$159 USD` (up to 10 pages), Standard `$299 USD` (up to 30 pages), Large `$389 USD` (up to 80 pages; 81 to 250 add `$3 USD`/page; over 250 custom quote), Developer mode `$45 USD`.
 - **Data Migrator** (https://redcenterstudio.com/app-mover/?tab=data#run): Free 1,000-record trial (7 days, once per app); 30-day passes: Starter `$39 USD` (10,000 records, 1 GB files), Migration `$69 USD` (100,000 records, 5 GB files), Large `$199 USD` (500,000 records, 50 GB files).
 - **What you own**: Everything deploys to your own Cloudflare account (Workers, D1, R2) as TypeScript, React, Hono, and Drizzle code with zero platform lock-in.
 
