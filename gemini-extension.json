@@ -1,0 +1,30 @@
+{
+  "name": "red-center-studio-connectors",
+  "version": "0.1.0",
+  "description": "Remote MCP connectors from Red Center Studio: WebDesk, Site Watch, VaultSheet and the Bubble to Cloudflare migrator.",
+  "mcpServers": {
+    "webdesk-claude": {
+      "httpUrl": "https://mcp.redcenterstudio.com/mcp"
+    },
+    "sitewatch": {
+      "httpUrl": "https://mcp.redcenterstudio.com/sitewatch/mcp"
+    },
+    "vaultsheet": {
+      "httpUrl": "https://mcp.redcenterstudio.com/vaultsheet/mcp"
+    },
+    "nocode-migrator": {
+      "httpUrl": "https://nc.redcenterstudio.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${NC_MIGRATOR_KEY}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Migrator API key",
+      "description": "Optional nc_... API key from https://redcenterstudio.com/app-mover/. Leave blank for the free audit, plan, 5-page preview and trial.",
+      "envVar": "NC_MIGRATOR_KEY",
+      "sensitive": true
+    }
+  ]
+}
