@@ -1,6 +1,6 @@
 # Bubble to Cloudflare App & Data Migrator
 
-Moves a Bubble® app's full UI, Cloudflare Workers backend, D1 database, and R2 files into your own Cloudflare account, with checks at every step. The audit, migration plan, 5-page live preview (core pages first), and data-only free trial (up to 1,000 records, once per app) are free and need no account.
+Moves a Bubble® app's full UI, Cloudflare Workers backend, D1 database, and R2 files into your own Cloudflare account, with checks at every step. The audit, migration plan, 5-page live preview (core pages first), and data-only free trial (up to 5,000 records and 1 GB of files, once per app) are free and need no account.
 
 - **Connector URL:** `https://nc.redcenterstudio.com/mcp`
 - **App Mover (UI, backend, and data rebuild):** https://redcenterstudio.com/app-mover/
