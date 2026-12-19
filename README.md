@@ -29,8 +29,8 @@ Each connector folder has its own short guide and a `server.json` for the [offic
 
 ## How it works / what it costs / what you own
 
-- **App Mover** (https://redcenterstudio.com/app-mover/): Free audit, migration plan, and 5-page interactive preview (no key). Full rebuilds including matching data pass, 2 rebuild rounds, and 30-day fix window: Small `$159 USD` (up to 10 pages), Standard `$299 USD` (up to 30 pages), Large `$389 USD` (up to 80 pages; 81 to 250 add `$3 USD`/page; over 250 custom quote), Developer mode `$45 USD`.
-- **Data Migrator** (https://redcenterstudio.com/app-mover/?tab=data#run): Free 1,000-record trial (7 days, once per app); 30-day passes: Starter `$39 USD` (10,000 records, 1 GB files), Migration `$69 USD` (100,000 records, 5 GB files), Large `$199 USD` (500,000 records, 50 GB files).
+- **App Mover** (https://redcenterstudio.com/app-mover/): Free audit, migration plan, and 5-page interactive preview (no key). The App Mover kit is free for apps up to 25 pages and $49.99 USD once for 26 to 100 pages, after a free 5-page preview. Prefer it done for you? From $199 USD after a free quote. Current prices: https://redcenterstudio.com/app-mover/
+- **Data Migrator** (https://redcenterstudio.com/app-mover/?tab=data#run): Free data trial of up to 5,000 records and 1 GB of files, once per app. The kit prices above cover the data move; bigger moves are done for you after a free quote.
 - **What you own**: Everything deploys to your own Cloudflare account (Workers, D1, R2) as TypeScript, React, Hono, and Drizzle code with zero platform lock-in.
 
 ## One plugin instead of eight connectors

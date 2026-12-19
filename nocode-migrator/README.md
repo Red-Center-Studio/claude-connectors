@@ -1,6 +1,6 @@
 # Bubble to Cloudflare App & Data Migrator
 
-Moves a Bubble® app's full UI, Cloudflare Workers backend, D1 database, and R2 files into your own Cloudflare account, with checks at every step. The audit, migration plan, 5-page live preview (core pages first), and data-only free trial (up to 1,000 records, once per app) are free and need no account.
+Moves a Bubble® app's full UI, Cloudflare Workers backend, D1 database, and R2 files into your own Cloudflare account, with checks at every step. The audit, migration plan, 5-page live preview (core pages first), and data-only free trial (up to 5,000 records and 1 GB of files, once per app) are free and need no account.
 
 - **Connector URL:** `https://nc.redcenterstudio.com/mcp`
 - **App Mover (UI, backend, and data rebuild):** https://redcenterstudio.com/app-mover/
@@ -10,7 +10,7 @@ Moves a Bubble® app's full UI, Cloudflare Workers backend, D1 database, and R2 
 ## How it works / what it costs / what you own
 
 - **How it works:** Upload your `.bubble` export (secrets stripped in transit) or connect credentials via a one-time secure `/connect` link, preview up to 10 core pages free, then deploy into your own Cloudflare account (Workers, D1, R2) with automated checks at every step.
-- **What it costs (USD):** Free audit, plan, 5-page interactive preview, and 1,000-record data trial (7 days). Data-only 30-day passes: Starter `$39 USD` (10k records, 1 GB), Migration `$69 USD` (100k records, 5 GB), Large `$199 USD` (500k records, 50 GB). Full App Mover builds (including matching data pass, 2 rebuild rounds, and 30-day fix window): Small `$159 USD` (up to 10 pages), Standard `$299 USD` (up to 30 pages), Large `$389 USD` (up to 80 pages; 81 to 250 add `$3 USD`/page; over 250 custom quote), Developer mode `$45 USD`, Done-for-you from `$899 USD` (the studio does the work through its migrator).
+- **What it costs (USD):** Free audit, plan, and 5-page interactive preview. Free data trial: up to 5,000 records and 1 GB of files, once per app. The App Mover kit is free for apps up to 25 pages and $49.99 USD once for 26 to 100 pages, after a free 5-page preview. Prefer it done for you? From $199 USD after a free quote. Current prices: https://redcenterstudio.com/app-mover/
 - **What you own:** 100% of the generated TypeScript, React, Hono, and Drizzle code running in your own Cloudflare account, with no ongoing platform fee.
 - **After the move:** Paying starts the full build straight away, and service keys are optional and can be added any time afterwards. Some moved apps need small touch-ups, and the owner can keep improving the app with their own AI coding agent (Claude Code, Antigravity and similar) using the polish prompt that comes with a paid build. Work is saved 30 days from the last activity on a paid move (7 days for a free preview).
 - **Sign-in email:** when the app's domain is in your own Cloudflare account and no other email key is saved, your moved app sends sign-in links and its other emails through Cloudflare Email Sending, from your own domain. No email key or outside email account is needed. A Brevo, SendGrid or similar key you save still wins. The Cloudflare token permission "Account, Email Sending, Edit" is optional; without it the app keeps the email provider it had. Cloudflare's own limits apply: transactional email only, with a daily limit that grows with use.
