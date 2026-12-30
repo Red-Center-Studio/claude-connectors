@@ -12,7 +12,7 @@ Remote MCP connectors you add to Claude by URL. Built and run by [Red Center Stu
 Also from the studio, in other repositories:
 
 - [Bubble to Cloudflare Migrator plugin & walkthrough](https://github.com/Red-Center-Studio/bubble-to-cloudflare-migrator): standalone plugin config, walkthrough video, and parity examples for Claude Code and Antigravity.
-- [Free website checks and WebDesk for AI agents](https://github.com/Red-Center-Studio/webdesk-mcp): five free website checks with no sign-in, and an API-key server that builds websites for agents.
+- [Free website checks and WebDesk for AI agents](https://github.com/Red-Center-Studio/webdesk-mcp): eight free website checks with no sign-in, and an API-key server that builds websites for agents.
 - [Claude Code plugin marketplace](https://github.com/Red-Center-Studio/claude-plugins): `/plugin marketplace add Red-Center-Studio/claude-plugins`.
 
 ## Add a connector to Claude
